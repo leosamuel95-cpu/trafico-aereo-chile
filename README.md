@@ -1,10 +1,10 @@
-## Aplicación en línea
-https://trafico-aereo-chile.streamlit.app
-
 # Tráfico aéreo en Chile — Proyecto final Taller de Programación II (Solemne II)
 
 Aplicación web realizada en Python con Streamlit que analiza los pasajeros y la carga
 transportados en vuelos nacionales e internacionales en Chile.
+
+## Aplicación en línea
+https://trafico-aereo-chile.streamlit.app
 
 ## Fuente de datos
 
@@ -56,7 +56,7 @@ requests, json, pandas, matplotlib y streamlit.
 
 1. Creamos una cuenta en https://github.com y un repositorio nuevo (público).
 2. Subimos al repositorio los archivos `app.py` y `requirements.txt`.
-3. Entrar a https://share.streamlit.io e iniciar sesión con la cuenta de GitHub.
-4. Presionar **Create app**, elegir el repositorio, la rama `main` y el archivo `app.py`.
-5. Presionar **Deploy**. Después de unos minutos la app queda publicada con un enlace
-   del tipo `https://nombre-de-la-app.streamlit.app`.
+3. Entrarmos a https://share.streamlit.io e iniciar sesión con la cuenta de GitHub.
+4. Presionamos **Create app**, elegir el repositorio, la rama `main` y el archivo `app.py`.
+5. Presionamos **Deploy**. Después de unos minutos la app queda publicada con un enlace
+   del tipo `https://trafico-aereo-chile.streamlit.app`.
