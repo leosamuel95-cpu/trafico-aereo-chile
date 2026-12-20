@@ -1,3 +1,6 @@
+## Aplicación en línea
+https://trafico-aereo-chile.streamlit.app
+
 # Tráfico aéreo en Chile — Proyecto final Taller de Programación II (Solemne II)
 
 Aplicación web realizada en Python con Streamlit que analiza los pasajeros y la carga
